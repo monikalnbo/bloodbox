@@ -1,0 +1,12 @@
+/// bloodbox shared/version — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.shared.version
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "shared/version"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "shared/version"
+}

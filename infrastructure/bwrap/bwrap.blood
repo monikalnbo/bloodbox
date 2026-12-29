@@ -1,0 +1,12 @@
+/// bloodbox infrastructure/bwrap — status: interface defined, implementation planned.
+namespace bloodbox.infrastructure.bwrap
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "infrastructure/bwrap"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/bwrap"
+}

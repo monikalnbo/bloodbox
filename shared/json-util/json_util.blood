@@ -1,0 +1,12 @@
+/// bloodbox shared/json-util — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.shared.json_util
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "shared/json-util"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "shared/json-util"
+}

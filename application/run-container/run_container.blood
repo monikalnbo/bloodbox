@@ -1,0 +1,12 @@
+/// bloodbox application/run-container — status: interface defined, implementation planned.
+namespace bloodbox.application.run_container
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "application/run-container"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "application/run-container"
+}

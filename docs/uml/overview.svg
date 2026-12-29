@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Inter, sans-serif">
+<rect width="1200" height="760" fill="#18181B"/>
+<text x="48" y="56" fill="#F4F4F5" font-size="30" font-weight="700">bloodbox</text>
+<text x="48" y="84" fill="#A1A1AA" font-size="15">Blood policy + orchestration layer · default-deny container shell · not a strong-isolation sandbox</text>
+<rect x="48" y="116" width="1104" height="72" rx="10" fill="#27272A" stroke="#3F3F46"/>
+<text x="72" y="146" fill="#F4F4F5" font-size="17" font-weight="600">interfaces</text>
+<text x="72" y="170" fill="#A1A1AA" font-size="13.5">cli · json-report · api · tui · daemon-api · events-api · metrics-api · plugin-api · config-api · completion</text>
+<rect x="48" y="202" width="1104" height="72" rx="10" fill="#27272A" stroke="#3F3F46"/>
+<text x="72" y="232" fill="#F4F4F5" font-size="17" font-weight="600">application</text>
+<text x="72" y="256" fill="#A1A1AA" font-size="13.5">pull-image · run-container · exec-session · escape-suite · build-image · compose · gc · snapshot · migrate · inspect</text>
+<line x1="600" y1="188" x2="600" y2="202" stroke="#71717A" stroke-width="1.5"/>
+<rect x="48" y="288" width="1104" height="72" rx="10" fill="#27272A" stroke="#3F3F46"/>
+<text x="72" y="318" fill="#F4F4F5" font-size="17" font-weight="600">domain</text>
+<text x="72" y="342" fill="#A1A1AA" font-size="13.5">policy · permission · error-taxonomy · container · image · volume · network · resource · lifecycle · identity</text>
+<line x1="600" y1="274" x2="600" y2="288" stroke="#71717A" stroke-width="1.5"/>
+<rect x="48" y="374" width="1104" height="72" rx="10" fill="#27272A" stroke="#3F3F46"/>
+<text x="72" y="404" fill="#F4F4F5" font-size="17" font-weight="600">infrastructure</text>
+<text x="72" y="428" fill="#A1A1AA" font-size="13.5">bwrap · oci · fingerprint · overlay · cgroup · netns · storage · registry-client · tarball · sysprobe</text>
+<line x1="600" y1="360" x2="600" y2="374" stroke="#71717A" stroke-width="1.5"/>
+<rect x="48" y="460" width="1104" height="72" rx="10" fill="#27272A" stroke="#3F3F46"/>
+<text x="72" y="490" fill="#F4F4F5" font-size="17" font-weight="600">security</text>
+<text x="72" y="514" fill="#A1A1AA" font-size="13.5">escape-tests · rulebook · seccomp · capability · apparmor · audit · signing · secrets · admission · forensics</text>
+<line x1="600" y1="446" x2="600" y2="460" stroke="#71717A" stroke-width="1.5"/>
+<rect x="48" y="546" width="1104" height="72" rx="10" fill="#27272A" stroke="#3F3F46"/>
+<text x="72" y="576" fill="#F4F4F5" font-size="17" font-weight="600">observability</text>
+<text x="72" y="600" fill="#A1A1AA" font-size="13.5">logging · error-report · metrics · tracing · health · events · log-driver · diagnostics · crash-report · audit-log</text>
+<line x1="600" y1="532" x2="600" y2="546" stroke="#71717A" stroke-width="1.5"/>
+<rect x="48" y="632" width="1104" height="72" rx="10" fill="#27272A" stroke="#3F3F46"/>
+<text x="72" y="662" fill="#F4F4F5" font-size="17" font-weight="600">shared/kernel</text>
+<text x="72" y="686" fill="#A1A1AA" font-size="13.5">kernel-types · error-codes · exit-codes · ids · time · bytes-fmt · json-util · result · version · testkit</text>
+<line x1="600" y1="618" x2="600" y2="632" stroke="#71717A" stroke-width="1.5"/>
+<text x="48" y="736" fill="#A1A1AA" font-size="13">dependencies point inward only · domain depends on shared/kernel only · backend: bubblewrap (pluggable later)</text>
+</svg>

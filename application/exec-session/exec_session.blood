@@ -1,0 +1,12 @@
+/// bloodbox application/exec-session — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.application.exec_session
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "application/exec-session"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "application/exec-session"
+}

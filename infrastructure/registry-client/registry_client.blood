@@ -1,0 +1,12 @@
+/// bloodbox infrastructure/registry-client — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.infrastructure.registry_client
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "infrastructure/registry-client"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/registry-client"
+}

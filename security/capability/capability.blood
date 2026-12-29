@@ -1,0 +1,12 @@
+/// bloodbox security/capability — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.security.capability
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "security/capability"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "security/capability"
+}

@@ -1,0 +1,12 @@
+/// bloodbox infrastructure/netns — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.infrastructure.netns
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "infrastructure/netns"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/netns"
+}

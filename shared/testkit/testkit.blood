@@ -1,0 +1,12 @@
+/// bloodbox shared/testkit — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.shared.testkit
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "shared/testkit"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "shared/testkit"
+}

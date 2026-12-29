@@ -1,0 +1,12 @@
+/// bloodbox observability/log-driver — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.observability.log_driver
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "observability/log-driver"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "observability/log-driver"
+}

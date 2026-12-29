@@ -1,0 +1,12 @@
+/// bloodbox observability/health — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.observability.health
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "observability/health"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "observability/health"
+}

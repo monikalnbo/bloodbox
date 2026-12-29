@@ -1,0 +1,12 @@
+/// bloodbox interfaces/metrics-api — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.interfaces.metrics_api
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "interfaces/metrics-api"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "interfaces/metrics-api"
+}

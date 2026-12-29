@@ -1,0 +1,12 @@
+/// bloodbox infrastructure/fingerprint — status: interface defined, implementation planned.
+namespace bloodbox.infrastructure.fingerprint
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "infrastructure/fingerprint"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/fingerprint"
+}

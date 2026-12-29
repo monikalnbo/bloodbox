@@ -1,0 +1,12 @@
+/// bloodbox application/snapshot — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.application.snapshot
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "application/snapshot"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "application/snapshot"
+}

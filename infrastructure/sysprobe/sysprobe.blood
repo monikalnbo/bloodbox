@@ -1,0 +1,12 @@
+/// bloodbox infrastructure/sysprobe — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.infrastructure.sysprobe
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "infrastructure/sysprobe"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/sysprobe"
+}

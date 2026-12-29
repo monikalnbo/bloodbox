@@ -1,0 +1,12 @@
+/// bloodbox application/pull-image — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.application.pull_image
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "application/pull-image"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "application/pull-image"
+}

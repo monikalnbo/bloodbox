@@ -1,0 +1,12 @@
+/// bloodbox observability/error-report — status: interface defined, implementation planned.
+namespace bloodbox.observability.error_report
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "observability/error-report"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "observability/error-report"
+}

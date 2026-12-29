@@ -1,0 +1,12 @@
+/// bloodbox shared/kernel-types — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.shared.kernel_types
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "shared/kernel-types"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "shared/kernel-types"
+}

@@ -1,0 +1,12 @@
+/// bloodbox application/escape-suite — status: interface defined, implementation planned.
+namespace bloodbox.application.escape_suite
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "application/escape-suite"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "application/escape-suite"
+}

@@ -1,0 +1,12 @@
+/// bloodbox shared/error-codes — status: interface defined, implementation planned.
+namespace bloodbox.shared.error_codes
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "shared/error-codes"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "shared/error-codes"
+}

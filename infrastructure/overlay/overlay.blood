@@ -1,0 +1,12 @@
+/// bloodbox infrastructure/overlay — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.infrastructure.overlay
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "infrastructure/overlay"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "infrastructure/overlay"
+}

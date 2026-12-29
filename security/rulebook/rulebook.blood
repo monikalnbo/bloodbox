@@ -1,0 +1,12 @@
+/// bloodbox security/rulebook — status: interface defined, implementation planned.
+namespace bloodbox.security.rulebook
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "security/rulebook"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "security/rulebook"
+}

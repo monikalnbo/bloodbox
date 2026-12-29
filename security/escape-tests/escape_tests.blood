@@ -1,0 +1,12 @@
+/// bloodbox security/escape-tests — status: interface defined, implementation planned.
+namespace bloodbox.security.escape_tests
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "security/escape-tests"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "security/escape-tests"
+}

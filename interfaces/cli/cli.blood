@@ -1,0 +1,12 @@
+/// bloodbox interfaces/cli — status: interface defined, implementation planned.
+namespace bloodbox.interfaces.cli
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "interfaces/cli"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "interfaces/cli"
+}

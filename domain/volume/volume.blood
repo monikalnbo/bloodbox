@@ -1,0 +1,12 @@
+/// bloodbox domain/volume — status: skeleton (interface placeholder, not implemented).
+namespace bloodbox.domain.volume
+
+/// Module name, for log records (`module` field).
+pub const MODULE: str = "domain/volume"
+
+/// Whether this module has a real implementation yet.
+pub fn implemented() -> bool { false }
+
+test "module name" {
+    assert MODULE == "domain/volume"
+}
