@@ -226,3 +226,9 @@ stateDiagram-v2
     Rejected --> [*]
     Destroyed --> [*]
 ```
+
+## Module relations / 模块关系图
+
+![relations](relations.png)
+
+Source: [relations.svg](relations.svg) — solid=dependency, dashed=call, thick arrow=data flow.
